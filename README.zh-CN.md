@@ -81,7 +81,7 @@
 
 ## 安装指南（DMG 版本）
 
-1. 前往 [GitHub Releases](https://github.com/DPT-VT/D7-ZIP-Classical/releases) 下载最新的 `D7-ZIP-Classical.dmg`。
+1. 前往 [GitHub Releases](https://github.com/vicrtang/D7-ZIP-Classical/releases) 下载最新的 `D7-ZIP-Classical.dmg`。
 2. 打开 `.dmg`，将 **D7Z.app** 拖入右侧的 **Applications（应用程序）** 文件夹。
 3. **首次打开说明（如尚未购买 Apple 开发者证书公证）**：
    - 先双击打开一次 `/Applications/D7Z.app`，弹出安全提示后点击取消/完成。
@@ -116,7 +116,7 @@
 
 ## 问题反馈
 
-- 如遇到 Bug 或有功能建议，欢迎前往 [GitHub Issues](https://github.com/DPT-VT/D7-ZIP-Classical/issues) 提交反馈。
+- 如遇到 Bug 或有功能建议，欢迎前往 [GitHub Issues](https://github.com/vicrtang/D7-ZIP-Classical/issues) 提交反馈。
 
 ## 开源协议与致谢
 

@@ -81,7 +81,7 @@ Whether you want full dual-pane archive management (`F9`), instant Finder right-
 
 ## Installation (DMG Release)
 
-1. Download the latest `D7-ZIP-Classical.dmg` from [GitHub Releases](https://github.com/DPT-VT/D7-ZIP-Classical/releases).
+1. Download the latest `D7-ZIP-Classical.dmg` from [GitHub Releases](https://github.com/vicrtang/D7-ZIP-Classical/releases).
 2. Open the `.dmg` and drag **D7Z.app** into **Applications**.
 3. **First launch (if unsigned / ad-hoc signed before Apple Notarization)**:
    - Double-click **D7Z.app** once and dismiss the Gatekeeper prompt.
@@ -116,7 +116,7 @@ Whether you want full dual-pane archive management (`F9`), instant Finder right-
 
 ## Feedback & Issues
 
-- Found a bug or have a feature request? Please open an issue on [GitHub Issues](https://github.com/DPT-VT/D7-ZIP-Classical/issues).
+- Found a bug or have a feature request? Please open an issue on [GitHub Issues](https://github.com/vicrtang/D7-ZIP-Classical/issues).
 
 ## License & Acknowledgments
 

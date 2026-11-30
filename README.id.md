@@ -60,7 +60,7 @@
 ## Persyaratan & Instalasi
 
 - **macOS 14.0 (Sonoma)** atau lebih baru (`Apple Silicon` / `Intel`).
-- Unduh `D7-ZIP-Classical.dmg` dari [GitHub Releases](https://github.com/DPT-VT/D7-ZIP-Classical/releases) lalu seret **D7Z.app** ke folder **Applications**.
+- Unduh `D7-ZIP-Classical.dmg` dari [GitHub Releases](https://github.com/vicrtang/D7-ZIP-Classical/releases) lalu seret **D7Z.app** ke folder **Applications**.
 - Pada peluncuran pertama (build sebelum Notarization Apple): klik **Open Anyway** di **System Settings → Privacy & Security**, atau jalankan `xattr -cr /Applications/D7Z.app` di Terminal, lalu aktifkan **D7ZFinderExtension** di **Extensions**.
 
 ## Lisensi

@@ -60,7 +60,7 @@
 ## सिस्टम आवश्यकताएँ और इंस्टॉलेशन
 
 - **macOS 14.0 (Sonoma)** या नया (`Apple Silicon` / `Intel`)।
-- [GitHub Releases](https://github.com/DPT-VT/D7-ZIP-Classical/releases) से `D7-ZIP-Classical.dmg` डाउनलोड करें और **D7Z.app** को **Applications** में ड्रैग करें।
+- [GitHub Releases](https://github.com/vicrtang/D7-ZIP-Classical/releases) से `D7-ZIP-Classical.dmg` डाउनलोड करें और **D7Z.app** को **Applications** में ड्रैग करें।
 - पहली बार खोलने पर (यदि Apple Notarized नहीं है): **System Settings → Privacy & Security → Open Anyway** चुनें या टर्मिनल में `xattr -cr /Applications/D7Z.app` चलाएँ, और Extensions में **D7ZFinderExtension** सक्षम करें।
 
 ## लाइसेंस

@@ -60,7 +60,7 @@
 ## Требования и установка
 
 - **macOS 14.0 (Sonoma)** или новее (`Apple Silicon` / `Intel`).
-- Скачайте `D7-ZIP-Classical.dmg` в [GitHub Releases](https://github.com/DPT-VT/D7-ZIP-Classical/releases) и перетащите **D7Z.app** в **Программы**.
+- Скачайте `D7-ZIP-Classical.dmg` в [GitHub Releases](https://github.com/vicrtang/D7-ZIP-Classical/releases) и перетащите **D7Z.app** в **Программы**.
 - При первом запуске (сборка без нотаризации Apple) нажмите **Подтвердить вход / Открыть** в **Системные настройки → Конфиденциальность и безопасность** или выполните `xattr -cr /Applications/D7Z.app`, затем включите **D7ZFinderExtension** в **Расширения**.
 
 ## Лицензия

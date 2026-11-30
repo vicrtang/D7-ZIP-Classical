@@ -72,7 +72,7 @@ Tanto si necesitas gestionar archivos comprimidos en vista de doble panel (`F9`)
 
 ## Instalación (DMG)
 
-1. Descarga el último `D7-ZIP-Classical.dmg` desde [GitHub Releases](https://github.com/DPT-VT/D7-ZIP-Classical/releases).
+1. Descarga el último `D7-ZIP-Classical.dmg` desde [GitHub Releases](https://github.com/vicrtang/D7-ZIP-Classical/releases).
 2. Abre el `.dmg` y arrastra **D7Z.app** a **Aplicaciones**.
 3. **Primer inicio (versión sin notarización de Apple)**:
    - Abre **D7Z.app** una vez, cierra el aviso y ve a **Ajustes del Sistema → Privacidad y seguridad → Abrir de todos modos**, o ejecuta en Terminal:
